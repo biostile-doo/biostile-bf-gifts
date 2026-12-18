@@ -6,7 +6,7 @@
  * Author: Biostile
  * Requires Plugins: woocommerce
  * Text Domain: biostile-gifts
- * Update URI: https://github.com/ferrabloom/biostile-bf-gifts
+ * Update URI: https://github.com/biostile-doo/biostile-bf-gifts
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 define( 'BFG_VERSION', '1.3.1' );
 define( 'BFG_FILE', __FILE__ );
 define( 'BFG_URL', plugin_dir_url( __FILE__ ) );
-define( 'BFG_REPO', 'https://github.com/ferrabloom/biostile-bf-gifts/' );
+define( 'BFG_REPO', 'https://github.com/biostile-doo/biostile-bf-gifts/' );
 
 require_once __DIR__ . '/includes/markets.php';
 require_once __DIR__ . '/includes/strings.php';
